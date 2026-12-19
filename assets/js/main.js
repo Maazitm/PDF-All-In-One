@@ -67,22 +67,4 @@
     });
   }
 
-  const form = document.querySelector("[data-contact-form]");
-  if (form) {
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const data = new FormData(form);
-      const subject = `PDF All in One message from ${data.get("name")}`;
-      const body = [
-        `Name: ${data.get("name")}`,
-        `Email: ${data.get("email")}`,
-        "",
-        data.get("message"),
-      ].join("\n");
-      const mailto = `mailto:?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      document.querySelector("[data-form-status]").textContent =
-        "Opening your email app. Review and send the message there.";
-      window.location.href = mailto;
-    });
-  }
 })();
