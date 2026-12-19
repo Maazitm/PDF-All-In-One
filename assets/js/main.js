@@ -52,6 +52,15 @@
       document.querySelectorAll(".panel").forEach((panel) => {
         panel.hidden = !panel.querySelector(".row-card:not([hidden])");
       });
+      document.querySelectorAll(".year-heading").forEach((heading) => {
+        let next = heading.nextElementSibling;
+        let hasVisiblePanel = false;
+        while (next && !next.classList.contains("year-heading")) {
+          if (next.matches(".panel:not([hidden])")) hasVisiblePanel = true;
+          next = next.nextElementSibling;
+        }
+        heading.hidden = !hasVisiblePanel;
+      });
       status.textContent = query
         ? `${visible} ${visible === 1 ? "subject" : "subjects"} found.`
         : `${visible} subjects listed.`;
