@@ -32,6 +32,6 @@ Open the local URL printed by the command. VS Code Live Server or Python's built
 
 `.github/workflows/deploy.yml` publishes the repository root to GitHub Pages when a commit is pushed to `main` or the workflow is run manually. In the repository's **Settings → Pages**, choose **GitHub Actions** as the build and deployment source. The workflow requires Pages deployment permission to be enabled by a repository administrator.
 
-## Contact form
+## Visitor counter
 
-The contact form opens a prefilled `mailto:` draft. The visitor reviews and sends it using their own email application; this static site does not submit or store messages on a server.
+The shared footer uses the `hits.sh` SVG badge API to display a small visitor-count chip. It avoids third-party JavaScript, cookies, account setup, and ad scripts. The count represents badge requests (and can include repeat visits, previews, or automated requests), not unique people.
