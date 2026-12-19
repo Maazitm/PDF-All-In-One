@@ -1,54 +1,50 @@
-<!DOCTYPE html>
-<!-- Coding By Web Coading -->
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-   <title>Login & Signup Form</title>
-     <link rel="stylesheet" href="stylelogin.css" /> 
-     <link rel="icon" href="logo.png" type="image/x-icon">
-  </head>
-  <body>
-    <section class="wrapper">
-      <div class="form signup">
-        <header>Signup</header>
-        <form action="home.html">
-          <input type="text" name="name" placeholder="Full name" required />
-          <input type="text" nmae="email"placeholder="Email address" required />
-          <input type="password" nmae="password" placeholder="Password" required />
-          <div class="checkbox">
-            <input type="checkbox" id="signupCheck" />
-            <label for="signupCheck">I accept all terms & conditions</label>
-          </div>
-          <input type="submit" value="Signup" />
-        </form>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Free BCA and MCA notes, previous year question papers, syllabus PDFs, and MCA-CET resources gathered for students.">
+  <meta name="theme-color" content="#f5f1e7">
+  <title>PDF All in One — BCA &amp; MCA Study Library</title>
+  <link rel="icon" href="assets/images/logo.png" type="image/png">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body id="top">
+  <div data-include="nav"></div>
+  <main class="home-main">
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">SSBES ITM College · Student resource library</span>
+        <h1 id="home-title">A quieter way to find your <em>study notes.</em></h1>
+        <p>Notes, past papers, and syllabus documents for BCA and MCA students — collected in one useful, searchable place.</p>
+        <div class="button-row">
+          <a class="button" href="pages/bca.html">Browse BCA material</a>
+          <a class="button secondary" href="pages/mca.html">Browse MCA material</a>
+        </div>
       </div>
-
-      <div class="form login">
-        <header>Login</header>
-        <form action="home.html">
-          <input type="text" placeholder="Email address" required />
-          <input type="password" placeholder="Password" required />
-          <a href="#">Forgot password?</a>
-          <input type="submit" value="Login" />
-        </form>
+      <div class="hero-art reveal" aria-label="PDF study resources">
+        <img src="assets/images/pdf.png" alt="Illustration of a PDF document folder">
+        <span class="hero-note">Built by students, for students</span>
       </div>
-
-      <script>
-        const wrapper = document.querySelector(".wrapper"),
-          signupHeader = document.querySelector(".signup header"),
-          loginHeader = document.querySelector(".login header");
-
-        loginHeader.addEventListener("click", () => {
-          wrapper.classList.add("active");
-        });
-        signupHeader.addEventListener("click", () => {
-          wrapper.classList.remove("active");
-        });
-      </script>
-      
-
     </section>
-  </body>
+
+    <section class="home-index" aria-labelledby="library-title">
+      <div class="index-intro">
+        <span class="kicker">The library</span>
+        <h2 id="library-title">Start with what you need.</h2>
+        <p>Browse by course, exam, or the semester you are working through.</p>
+      </div>
+      <div class="index-list">
+        <a class="index-link" href="pages/bca.html"><small>01 / COURSE NOTES</small><strong>BCA</strong></a>
+        <a class="index-link" href="pages/mca.html"><small>02 / COURSE NOTES</small><strong>MCA</strong></a>
+        <a class="index-link" href="pages/bca-previous.html"><small>03 / EXAM PRACTICE</small><strong>Previous papers</strong></a>
+        <a class="index-link" href="pages/syllabus.html"><small>04 / COURSE GUIDE</small><strong>BCA syllabus</strong></a>
+        <a class="index-link" href="pages/mca-cet.html"><small>05 / ENTRANCE EXAM</small><strong>MCA-CET</strong></a>
+        <a class="index-link" href="pages/other-programs.html"><small>06 / MORE TO EXPLORE</small><strong>Other programs</strong></a>
+      </div>
+    </section>
+  </main>
+  <div data-include="footer"></div>
+  <script src="assets/js/main.js" defer></script>
+</body>
 </html>
